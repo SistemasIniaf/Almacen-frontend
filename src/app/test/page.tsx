@@ -3,7 +3,7 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { Field, FieldGroup } from "@/components/ui/field";
-import { FormInput } from "@/components/form/FormInput";
+import { FormInput } from "@/components/ui/form/FormInput";
 import { Button } from "@/components/ui/button";
 import { TestFormData, testSchema } from "@/lib/validations/test.schema";
 import {
@@ -14,11 +14,11 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { FormTextarea } from "@/components/form/FormTextarea";
-import { FormSelect } from "@/components/form/FormSelect";
-import { FormCheckbox } from "@/components/form/FormCheckbox";
-import { FormRadioGroup } from "@/components/form/FormRadioGroup";
-import { FormDatePicker } from "@/components/form/FormDatePicker";
+import { FormTextarea } from "@/components/ui/form/FormTextarea";
+import { FormSelect } from "@/components/ui/form/FormSelect";
+import { FormCheckbox } from "@/components/ui/form/FormCheckbox";
+import { FormRadioGroup } from "@/components/ui/form/FormRadioGroup";
+import { FormDatePicker } from "@/components/ui/form/FormDatePicker";
 
 const spokenLanguages = [
   { value: "en", label: "English" },
